@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Environment variables
+.env
+
+# Database file (Taki shopkeeper ka data public na ho)
+backend/database/shop.db
+
+# Build files
+dist/
+build/
